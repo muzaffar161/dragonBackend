@@ -1,8 +1,6 @@
-# Build directory
+
 build/
 
-# Executable
 drogon_backend
 
-# VSCode files
 .vscode/
